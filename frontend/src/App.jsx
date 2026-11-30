@@ -294,7 +294,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/analyze-career",
+        "https://careerpilot-ai-5gns.onrender.com/analyze-career",
         {
           method: "POST",
           headers: {
@@ -340,7 +340,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/generate-roadmap",
+        "https://careerpilot-ai-5gns.onrender.com/generate-roadmap",
         {
           method: "POST",
           headers: {
@@ -383,7 +383,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/recommend-projects",
+        "https://careerpilot-ai-5gns.onrender.com/recommend-projects",
         {
           method: "POST",
           headers: {
@@ -444,7 +444,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/career-chat",
+        "https://careerpilot-ai-5gns.onrender.com/career-chat",
         {
           method: "POST",
           headers: {
